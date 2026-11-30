@@ -1,9 +1,9 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>오늘도 카페! 개인정보처리방침 / Cafe Today! Privacy Policy</title><style>body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.65;color:#2b2220;background:#fffaf4}h1{font-size:1.6em}h2{font-size:1.15em;margin-top:1.6em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #e3d6c8;padding:6px 8px;text-align:left;vertical-align:top}nav{margin-bottom:16px}a{color:#9a4b2c}hr{margin:40px 0;border:0;border-top:1px solid #e3d6c8}</style></head><body>
 <nav><a href="#ko">한국어</a> · <a href="#en">English</a></nav>
 <section id="ko" lang="ko"><h1>「오늘도 카페!」 개인정보처리방침</h1>
-<p>시행일: 2026-11-30</p>
+<p>시행일: 2026-12-01</p>
 <p>개발자: 「오늘도 카페!」 개발자(이하 「개발자」) · 문의: deblic.apps@gmail.com</p>
-<p>「오늘도 카페!」(이하 「앱」)는 계정이나 로그인 없이 기기에서 즐기는 퍼즐 게임입니다. 이 방침은 앱이 어떤 정보를 다루는지, 앱에 들어 있는 광고 도구(Google)가 어떤 정보를 처리하는지 설명합니다.</p>
+<p>「오늘도 카페!」(이하 「앱」)는 계정이나 로그인 없이 기기에서 즐기는 퍼즐 게임입니다. 이 방침은 앱이 어떤 정보를 다루는지, 앱에 들어 있는 광고 도구(Google)와 선택 기능인 Google Play 게임즈 업적 연결이 어떤 정보를 처리하는지 설명합니다.</p>
 <h2>1. 개발자가 직접 수집하는 정보</h2>
 <p><strong>없습니다.</strong> 개발자는 서버를 운영하지 않으며, 앱은 개발자에게 어떤 정보도 보내지 않습니다.</p>
 <h2>2. 기기 안에만 저장되는 정보</h2>
@@ -14,6 +14,7 @@
 <li>광고 보상 횟수와 시각(하루 횟수 제한용)</li>
 <li>광고를 처음 이용할 때 입력한 <strong>태어난 해</strong>와 입력한 날짜. 이 값은 아래 4절의 광고 처리 방식을 정하는 데만 쓰이며, 태어난 해 자체는 Google을 포함해 누구에게도 전송되지 않습니다.</li>
 <li>이전 버전에서 진행을 가져온 기록</li>
+<li>업적 달성 기록과 아직 Google Play 게임즈에 보내지 않은 업적 목록, Play 게임즈 연결에 성공한 적이 있는지 표시(5절)</li>
 <li><strong>플레이 기록(선택 기능, 기본 꺼짐)</strong>: 사용자가 설정 › 「플레이 기록」에서 「기록 남기기」를 직접 켠 경우에만, 기기 안의 별도 파일에 게임 날짜(매일 오전 5시 기준)별 플레이 숫자를 저장합니다. 꺼져 있으면 아무것도 기록하지 않습니다.</li>
 <ul>
 <li>저장 항목: 그날 플레이했는지, 앱을 열거나 다시 돌아온 횟수, 앱을 화면에 띄워 둔 시간(10초 단위), 서빙한 주문 수(일반·특별·이야기·시즌 이벤트 주문), 첫 시도에 성공한 주문 수, 받은 일일 목표 수, 「오늘의 한 잔」을 받았는지, 주간 테마 점수와 받은 단계, 새로 얻은 메뉴 숙련 별 수, 플레이어 레벨, 끝까지 본 보상형 광고 수, 「다른 손님」으로 손님을 바꾼 횟수. 날짜별로 나누기 위해 기록을 시작한 날짜와 그 요일도 저장합니다. 최근 120일 치만 남기고 그보다 오래된 날은 지웁니다.</li>
@@ -38,23 +39,34 @@
 <p>광고를 처음 쓰기 전에 태어난 해를 한 번 묻습니다(미리 골라 둔 값 없음). 나이는 태어난 해로 계산할 수 있는 가장 어린 나이로 봅니다.</p>
 <table><tr><th>나이</th><th>처리</th></tr><tr><td>답하지 않음</td><td>광고를 요청하지 않음</td></tr><tr><td>14세 미만</td><td><strong>광고를 보여 주지 않음.</strong> 광고 SDK와 UMP를 시작하지 않음</td></tr><tr><td>14~15세</td><td><strong>맞춤형이 아닌 광고만.</strong> Google에 「동의 연령 미만 사용자」(TFUA)와 청소년 처리(TEEN)로 요청해 광고 ID 전송·맞춤 광고·리마케팅이 꺼짐</td></tr><tr><td>16세 이상</td><td>유럽 등 동의 양식이 있는 지역에서 사용자가 동의한 경우에만 맞춤형 광고. 동의 양식이 없는 지역(예: 한국)에서는 맞춤형이 아닌 광고</td></tr></table>
 <p>모든 광고 요청에는 「전체 이용가(G)」 광고만 받도록 설정합니다. 한 번 답한 태어난 해는 앱 안에서 바꿀 수 없습니다(앱 데이터를 지우면 다시 묻습니다).</p>
-<h2>5. 사용자의 선택</h2>
+<h2>5. Google Play 게임즈 업적(선택 기능)</h2>
+<p>업적은 기기 안에 기록되며, Google Play 게임즈에 연결하지 않아도 앱 안에서 볼 수 있습니다. 연결은 선택 사항입니다.</p>
+<ul>
+<li>Google Play 게임즈 서비스(Google LLC 제공)는 사용자가 업적 화면에서 「연결」 버튼을 누른 경우에만 시작됩니다. 연결한 적이 없는 사용자는 앱을 시작하거나 업적 화면을 열어도 Play 게임즈 서비스가 시작되지 않습니다.</li>
+<li>연결에 성공하면 그 사실을 기기에 기록하고, 이후 앱을 시작할 때 별도 화면 없이 연결 상태를 확인합니다. 이 확인에서 연결되지 않은 것으로 나오면 기록을 지우고, 다음부터는 다시 「연결」을 누르기 전까지 시작하지 않습니다.</li>
+<li>연결된 동안 앱이 Play 게임즈로 보내는 것은 달성한 업적의 업적 ID뿐입니다. 연결 전에 달성한 업적이나 오프라인에서 달성한 업적은 기기에 기록해 두었다가 연결된 상태에서 보냅니다.</li>
+<li>로그인과 Play 게임즈 프로필, 게임별 플레이어 ID 처리는 Google이 합니다. 앱은 플레이어 ID나 프로필 정보를 저장하거나 개발자를 포함해 누구에게도 보내지 않으며, 광고(AdMob)나 다른 도구에 전달하지 않습니다.</li>
+<li>Play 게임즈 연결은 게임 저장, 진행, 보상과 관계가 없습니다. 연결하지 않거나 취소해도 게임을 그대로 이용할 수 있습니다.</li>
+<li>앱 안에는 연결 해제 버튼이 없습니다. Play 게임즈 프로필 설정에서 이 게임의 Play 게임즈 데이터나 프로필을 삭제할 수 있습니다: <a href="https://support.google.com/googleplay/answer/9130646">https://support.google.com/googleplay/answer/9130646</a>, 프로필 공개 범위 등 설정: <a href="https://support.google.com/googleplay/answer/3129346">https://support.google.com/googleplay/answer/3129346</a></li>
+<li>Google의 처리는 Google 개인정보처리방침을 따릅니다: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h2>6. 사용자의 선택</h2>
 <ul>
 <li>광고 보상을 쓰지 않으면 광고가 나오지 않습니다.</li>
 <li>설정 › 개인정보 옵션에서 광고 상태를 보고, 동의 양식이 제공되는 지역에서는 동의를 다시 설정할 수 있습니다.</li>
 <li>기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다(Android 설정 › 개인정보 보호 › 광고).</li>
 </ul>
-<h2>6. 아동</h2>
+<h2>7. 아동</h2>
 <p>이 앱은 아동을 대상으로 하지 않습니다(13세 이상 대상). 14세 미만으로 답한 사용자에게는 광고를 보여 주지 않으며, 개발자는 어떤 사용자에 대해서도 개인정보를 수집하지 않습니다.</p>
-<h2>7. 보관과 삭제</h2>
-<p>개발자가 보관하는 데이터는 없습니다. 기기 안 데이터는 앱 삭제 또는 앱 데이터 삭제로 지워집니다. Google이 처리하는 광고 데이터는 Google의 정책에 따라 보관·삭제되며, 광고 ID 재설정·삭제로 연결을 끊을 수 있습니다.</p>
-<h2>8. 변경과 문의</h2>
+<h2>8. 보관과 삭제</h2>
+<p>개발자가 보관하는 데이터는 없습니다. 기기 안 데이터는 앱 삭제 또는 앱 데이터 삭제로 지워집니다. Google이 처리하는 광고 데이터는 Google의 정책에 따라 보관·삭제되며, 광고 ID 재설정·삭제로 연결을 끊을 수 있습니다. Google Play 게임즈 데이터는 Google의 정책에 따라 보관되며 5절의 방법으로 삭제할 수 있습니다.</p>
+<h2>9. 변경과 문의</h2>
 <p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 고칩니다. 문의: deblic.apps@gmail.com</p>
-<p>변경 이력: 2026-11-30 — 2절에 「플레이 기록」(1.0.1 선택 기능, 기본 꺼짐) 항목 추가 (최초 시행 2026-11-29).</p></section><hr>
+<p>변경 이력: 2026-12-01 — 5절 「Google Play 게임즈 업적(선택 기능)」 추가, 2절에 업적 기록 항목 추가, 이후 절 번호 변경. 2026-11-30 — 2절에 「플레이 기록」(1.0.1 선택 기능, 기본 꺼짐) 항목 추가 (최초 시행 2026-11-29).</p></section><hr>
 <section id="en" lang="en"><h1>Cafe Today! Privacy Policy</h1>
-<p>Effective date: 2026-11-30</p>
+<p>Effective date: 2026-12-01</p>
 <p>Developer: the developer of Cafe Today! ("we") · Contact: deblic.apps@gmail.com</p>
-<p>Cafe Today! (the "app") is a puzzle game played on your device with no account or sign-in. This policy explains what information the app handles and what the advertising tools inside it (from Google) process.</p>
+<p>Cafe Today! (the "app") is a puzzle game played on your device with no account or sign-in. This policy explains what information the app handles and what the advertising tools inside it (from Google) and the optional Google Play Games achievements connection process.</p>
 <h2>1. Information we collect</h2>
 <p><strong>None.</strong> We run no servers, and the app sends no information to us.</p>
 <h2>2. Information stored only on your device</h2>
@@ -65,6 +77,7 @@
 <li>rewarded-ad counts and times (for the daily limit)</li>
 <li>the <strong>year of birth</strong> you enter the first time you use ads, and the date you entered it. It is used only to decide how ads are handled (section 4). The year itself is not sent to anyone, Google included.</li>
 <li>a record of progress imported from an earlier version</li>
+<li>achievements you have earned, the list of achievements not yet sent to Google Play Games, and a marker of whether you have connected to Play Games successfully (section 5)</li>
 <li><strong>Play log (optional, off by default)</strong>: only if you turn on "Logging" yourself in Settings › "Play log", the app keeps play numbers for each game day (days start at 5 a.m.) in a separate file on your device. While it is off, nothing is recorded.</li>
 <ul>
 <li>What is kept: whether you played that day, how many times you opened or returned to the app, how long the app was on screen (in 10-second steps), orders served (regular, special, story and seasonal event orders), orders cleared on the first try, daily goals claimed, whether "Today's first cup" was claimed, weekly theme points and tiers claimed, new menu skill stars, player level, rewarded ads watched to the end, and how many times you used "Next guest". To group the numbers by day, the date the log started and its weekday are also kept. Only the last 120 days are kept; older days are deleted.</li>
@@ -89,17 +102,28 @@
 <p>Before ads are used for the first time, the app asks your year of birth once (nothing is pre-selected). Age is taken as the youngest age that year allows.</p>
 <table><tr><th>Age</th><th>Handling</th></tr><tr><td>No answer</td><td>No ad requests</td></tr><tr><td>Under 14</td><td><strong>No ads.</strong> The ad SDK and UMP are not started</td></tr><tr><td>14–15</td><td><strong>Non-personalized ads only.</strong> Requests are tagged "under the age of consent" (TFUA) and teen treatment (TEEN), which turns off advertising-ID transmission, personalized ads and remarketing</td></tr><tr><td>16 and over</td><td>Personalized ads only where a consent form is shown (e.g. the EEA/UK) and you consent; elsewhere (e.g. Korea) non-personalized ads</td></tr></table>
 <p>Every ad request is limited to ads rated for general audiences (G). The year you enter cannot be changed in the app (clearing the app's data asks again).</p>
-<h2>5. Your choices</h2>
+<h2>5. Google Play Games achievements (optional)</h2>
+<p>Achievements are recorded on your device and can be viewed in the app without connecting to Google Play Games. Connecting is optional.</p>
+<ul>
+<li>Google Play Games Services (provided by Google LLC) starts only if you tap "Connect" on the achievements screen. If you have never connected, Play Games Services is not started when you launch the app or open the achievements screen.</li>
+<li>After a successful connection, the app records that on your device and, on later launches, checks the connection without showing any screen. If that check finds you are not connected, the record is cleared and Play Games is not started again until you tap "Connect".</li>
+<li>While connected, the only thing the app sends to Play Games is the achievement ID of each achievement you earn. Achievements earned before connecting or while offline are kept on your device and sent once you are connected.</li>
+<li>Sign-in, your Play Games profile and the game-specific player ID are handled by Google. The app does not store your player ID or profile information, does not send them to anyone (including us), and does not pass them to advertising (AdMob) or any other tool.</li>
+<li>Connecting to Play Games has nothing to do with your game save, progress or rewards. You can keep playing if you do not connect or cancel.</li>
+<li>There is no disconnect button in the app. You can delete this game's Play Games data, or your Play Games profile, in your Play Games profile settings: <a href="https://support.google.com/googleplay/answer/9130646">https://support.google.com/googleplay/answer/9130646</a>; profile visibility and other settings: <a href="https://support.google.com/googleplay/answer/3129346">https://support.google.com/googleplay/answer/3129346</a></li>
+<li>Google's processing is governed by the Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h2>6. Your choices</h2>
 <ul>
 <li>If you don't use ad rewards, no ads are shown.</li>
 <li>Settings › Privacy options shows the ad status and, where a consent form applies, lets you change your consent.</li>
 <li>You can reset or delete your advertising ID in Android settings (Privacy › Ads).</li>
 </ul>
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>The app is not directed to children (intended for ages 13 and over). Users who answer under 14 are shown no ads, and we collect no personal information from anyone.</p>
-<h2>7. Retention and deletion</h2>
-<p>We keep no data. On-device data is deleted when you uninstall the app or clear its data. Advertising data processed by Google is kept and deleted under Google's policies; resetting or deleting your advertising ID breaks the link.</p>
-<h2>8. Changes and contact</h2>
+<h2>8. Retention and deletion</h2>
+<p>We keep no data. On-device data is deleted when you uninstall the app or clear its data. Advertising data processed by Google is kept and deleted under Google's policies; resetting or deleting your advertising ID breaks the link. Google Play Games data is kept under Google's policies and can be deleted as described in section 5.</p>
+<h2>9. Changes and contact</h2>
 <p>If this policy changes, we will post the new version on this page and update the effective date. Contact: deblic.apps@gmail.com</p>
-<p>Change history: 2026-11-30 — added "Play log" (optional 1.0.1 feature, off by default) to section 2 (first effective 2026-11-29).</p></section>
+<p>Change history: 2026-12-01 — added section 5 "Google Play Games achievements (optional)", added achievement records to section 2, and renumbered later sections. 2026-11-30 — added "Play log" (optional 1.0.1 feature, off by default) to section 2 (first effective 2026-11-29).</p></section>
 </body></html>
